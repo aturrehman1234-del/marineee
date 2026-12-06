@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1030">
+  <meta name="description" content="MARINE ❤️ — Miles Apart, But Never Apart in My Heart. A long-distance love letter.">
+  <title>MARINE ❤️ | Miles Apart, But Never Apart in My Heart</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 57C13 44 5 33 5 22 5 12 13 6 21 6c5 0 9 2 11 6 2-4 6-6 11-6 8 0 16 6 16 16 0 11-8 22-27 35Z' fill='%23ff8fb3'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- Opening overlay -->
+  <div class="opening" id="openingOverlay" aria-label="Opening screen">
+    <canvas id="openingSky" class="opening-sky" aria-hidden="true"></canvas>
+    <div class="opening-content">
+      <p class="opening-eyebrow">for the one I love</p>
+      <h1 class="opening-title" aria-label="MARINE">
+        <span class="opening-merine">MARINE</span>
+        <span class="opening-heart" aria-hidden="true">❤️</span>
+      </h1>
+      <p class="opening-subtitle">Miles Apart, But Never Apart in My Heart.</p>
+      <div class="opening-scene" aria-hidden="true">
+        <svg viewBox="0 0 400 320" class="scene-svg" focusable="false">
+          <defs>
+            <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff9e6"/>
+              <stop offset="60%" stop-color="#ffeeb5"/>
+              <stop offset="100%" stop-color="#f5d98a"/>
+            </radialGradient>
+          </defs>
+          <!-- Moon -->
+          <circle cx="320" cy="70" r="48" fill="url(#moonGlow)"/>
+          <circle cx="305" cy="60" r="8" fill="#f0e0a0" opacity="0.4"/>
+          <circle cx="335" cy="80" r="5" fill="#f0e0a0" opacity="0.35"/>
+          <!-- Girl silhouette holding phone -->
+          <g transform="translate(120,40)">
+            <ellipse cx="60" cy="230" rx="55" ry="12" fill="rgba(0,0,0,0.15)"/>
+            <path d="M40 220 L40 140 Q40 100 70 100 Q100 100 100 140 L100 220 Z" fill="#6b4d8a"/>
+            <circle cx="70" cy="75" r="32" fill="#f5d0b8"/>
+            <path d="M38 70 Q38 30 70 28 Q102 30 102 70 Q95 45 70 42 Q45 45 38 70 Z" fill="#3d2a4a"/>
+            <rect x="80" y="110" width="28" height="50" rx="4" fill="#2a1a3a" stroke="#8a7ab8" stroke-width="2"/>
+            <circle cx="94" cy="135" r="3" fill="#ff8fb3"/>
+            <!-- arm holding phone up -->
+            <path d="M100 150 Q130 130 115 100" fill="none" stroke="#f5d0b8" stroke-width="10" stroke-linecap="round"/>
+          </g>
+          <!-- floating hearts near girl -->
+          <text x="60" y="80" font-size="18" fill="#ff8fb3" opacity="0.7">♥</text>
+          <text x="40" y="120" font-size="14" fill="#c4b5fd" opacity="0.6">♥</text>
+          <text x="80" y="50" font-size="12" fill="#ffb3d0" opacity="0.5">♥</text>
+        </svg>
+      </div>
+      <!-- Small animated video (long-distance theme) shown on opening/login -->
+      <div class="opening-video-wrap" aria-hidden="true">
+        <div class="opening-ldr-anim" id="openingLdrAnim">
+          <svg viewBox="0 0 640 360" class="opening-ldr-svg" focusable="false">
+            <defs>
+              <linearGradient id="ldrSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1a1030"/>
+                <stop offset="60%" stop-color="#2d1f4e"/>
+                <stop offset="100%" stop-color="#4a3060"/>
+              </linearGradient>
+              <radialGradient id="ldrMoon" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fffef0"/>
+                <stop offset="70%" stop-color="#fff5c8"/>
+                <stop offset="100%" stop-color="#f0d878"/>
+              </radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#ldrSky)" rx="14"/>
+            <circle cx="90" cy="55" r="2" fill="#fff" opacity="0.7"/>
+            <circle cx="160" cy="35" r="1.5" fill="#fff" opacity="0.6"/>
+            <circle cx="520" cy="45" r="2" fill="#fff" opacity="0.7"/>
+            <circle cx="560" cy="70" r="1.5" fill="#fff" opacity="0.5"/>
+            <circle cx="320" cy="40" r="1.8" fill="#fff" opacity="0.6"/>
+            <circle cx="320" cy="90" r="46" fill="url(#ldrMoon)"/>
+            <circle cx="305" cy="78" r="8" fill="#e8d890" opacity="0.35"/>
+            <circle cx="338" cy="98" r="5" fill="#e8d890" opacity="0.3"/>
+            <!-- Girl left -->
+            <g class="ldr-girl">
+              <ellipse cx="140" cy="280" rx="70" ry="10" fill="rgba(0,0,0,0.25)"/>
+              <path d="M95 270 L95 190 Q95 150 140 150 Q185 150 185 190 L185 270 Z" fill="#8b5fc7"/>
+              <circle cx="140" cy="120" r="34" fill="#f5d0b8"/>
+              <path d="M106 115 Q106 72 140 70 Q174 72 174 115 Q166 88 140 85 Q114 88 106 115 Z" fill="#4a2d5c"/>
+              <rect x="155" y="175" width="26" height="44" rx="4" fill="#1a1025" stroke="#a78bda" stroke-width="1.5"/>
+              <circle cx="168" cy="197" r="3" fill="#ff8fb3" class="ldr-phone-dot"/>
+              <path d="M178 215 Q205 198 192 172" fill="none" stroke="#f5d0b8" stroke-width="9" stroke-linecap="round"/>
+            </g>
+            <!-- Boy right -->
+            <g class="ldr-boy">
+              <ellipse cx="500" cy="280" rx="70" ry="10" fill="rgba(0,0,0,0.25)"/>
+              <path d="M455 270 L455 190 Q455 150 500 150 Q545 150 545 190 L545 270 Z" fill="#5b7fd4"/>
+              <circle cx="500" cy="120" r="34" fill="#d4a574"/>
+              <path d="M468 112 Q468 72 500 70 Q532 72 532 112 Q524 88 500 86 Q476 88 468 112 Z" fill="#2d1f0f"/>
+              <rect x="460" y="175" width="26" height="44" rx="4" fill="#1a1025" stroke="#7b9be8" stroke-width="1.5"/>
+              <circle cx="473" cy="197" r="3" fill="#7b9be8" class="ldr-phone-dot"/>
+              <path d="M463 215 Q436 198 449 172" fill="none" stroke="#d4a574" stroke-width="9" stroke-linecap="round"/>
+            </g>
+            <!-- Connection -->
+            <path d="M210 210 Q320 140 430 210" fill="none" stroke="rgba(255,183,211,0.55)" stroke-width="2" stroke-dasharray="7 5" class="ldr-conn"/>
+            <circle cx="320" cy="168" r="5" fill="#ff8fb3" class="ldr-pulse"/>
+            <text x="250" y="155" font-size="16" fill="#ff8fb3" class="ldr-heart-float">♥</text>
+            <text x="370" y="150" font-size="14" fill="#c4b5fd" class="ldr-heart-float2">♥</text>
+            <text x="305" y="135" font-size="12" fill="#ffb3d0" class="ldr-heart-float3">♥</text>
+          </svg>
+          <p class="opening-anim-caption">Two hearts, one love — connected across the distance.</p>
+        </div>
+      </div>
+      <p class="opening-message">"To the person who lives miles away but occupies every corner of my heart..."</p>
+      <button class="btn-open-heart" id="openHeartBtn" type="button">
+        Open My Heart ❤️
+      </button>
+    </div>
+  </div>
+
+  <!-- Background music (DC "The Rose" BGM, low volume, loops) -->
+  <audio id="bgMusic" loop preload="auto" playsinline autoplay>
+    <source src="assets/dc-the-rose-bgm.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Small music toggle -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music" aria-pressed="false">
+    <span class="music-toggle-icon" aria-hidden="true">♪</span>
+    <span class="music-toggle-text" id="musicToggleText">Music: Off</span>
+  </button>
+
+  <!-- Main site -->
+  <div class="site-wrapper" id="siteWrapper">
+    <canvas id="bgSky" class="bg-sky" aria-hidden="true"></canvas>
+
+    <!-- Custom cursor (desktop only) -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true">
+      <svg viewBox="0 0 32 32" focusable="false">
+        <path d="M16 28 C6 20 2 14 2 9 C2 5 5 2 9 2 C11.5 2 14 3.5 15 5.5 C16 3.5 18.5 2 21 2 C25 2 28 5 28 9 C28 14 24 20 16 28Z" fill="#ff8fb3" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="8" cy="8" r="4" fill="#fff" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <header class="site-header">
+      <span class="brand-text">MARINE ❤️</span>
+      <nav class="header-nav" aria-label="Quick navigation">
+        <a href="#letterSection">Letter</a>
+        <a href="#heartsSection">Notes</a>
+        <a href="#voiceSection">Voice</a>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <!-- Hero -->
+      <section class="hero-section" aria-labelledby="heroHeading">
+        <p class="hero-eyebrow">for the one who lives in my heart</p>
+        <h1 id="heroHeading" class="hero-title">
+          <span class="hero-merine-name">MARINE</span>
+          <span class="hero-heart-emoji" aria-hidden="true">❤️</span>
+        </h1>
+        <p class="hero-subtitle">Miles Apart, But Never Apart in My Heart.</p>
+        <div class="hero-scene">
+          <div class="hero-scene-inner" id="heroSceneInner">
+            <!-- SVG scene: boy and girl on phones, moon between them -->
+            <svg viewBox="0 0 900 420" class="ldr-scene-svg" role="img" aria-label="Animated scene of a girl and boy in long distance, both looking at their phones and the moon">
+              <defs>
+                <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#1a1030"/>
+                  <stop offset="50%" stop-color="#2d1f4e"/>
+                  <stop offset="100%" stop-color="#4a3060"/>
+                </linearGradient>
+                <radialGradient id="moonBig" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#fffef0"/>
+                  <stop offset="70%" stop-color="#fff5c8"/>
+                  <stop offset="100%" stop-color="#f0d878"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="420" fill="url(#skyGrad)" rx="24"/>
+              <!-- Stars -->
+              <circle cx="80" cy="60" r="2" fill="#fff" opacity="0.8"/>
+              <circle cx="150" cy="40" r="1.5" fill="#fff" opacity="0.7"/>
+              <circle cx="220" cy="80" r="2.5" fill="#fff" opacity="0.9"/>
+              <circle cx="680" cy="50" r="2" fill="#fff" opacity="0.8"/>
+              <circle cx="750" cy="90" r="1.5" fill="#fff" opacity="0.6"/>
+              <circle cx="820" cy="60" r="2" fill="#fff" opacity="0.85"/>
+              <circle cx="400" cy="30" r="1.5" fill="#fff" opacity="0.5"/>
+              <circle cx="500" cy="45" r="2" fill="#fff" opacity="0.7"/>
+              <!-- Moon -->
+              <circle cx="450" cy="100" r="60" fill="url(#moonBig)"/>
+              <circle cx="430" cy="85" r="10" fill="#e8d890" opacity="0.4"/>
+              <circle cx="470" cy="110" r="7" fill="#e8d890" opacity="0.3"/>
+              <!-- Girl (left) -->
+              <g class="char-girl" transform="translate(80,120)">
+                <ellipse cx="80" cy="260" rx="70" ry="14" fill="rgba(0,0,0,0.2)"/>
+                <path d="M30 250 L30 160 Q30 110 80 110 Q130 110 130 160 L130 250 Z" fill="#8b5fc7"/>
+                <circle cx="80" cy="80" r="40" fill="#f5d0b8"/>
+                <path d="M40 75 Q40 20 80 18 Q120 20 120 75 Q110 40 80 36 Q50 40 40 75 Z" fill="#4a2d5c"/>
+                <rect x="100" y="140" width="35" height="60" rx="5" fill="#1a1025" stroke="#a78bda" stroke-width="2"/>
+                <circle cx="117" cy="170" r="4" fill="#ff8fb3" class="phone-glow"/>
+                <path d="M130 200 Q170 175 150 140" fill="none" stroke="#f5d0b8" stroke-width="12" stroke-linecap="round"/>
+                <!-- heart bubble -->
+                <text x="160" y="120" font-size="20" fill="#ff8fb3" class="float-heart">♥</text>
+              </g>
+              <!-- Boy (right) -->
+              <g class="char-boy" transform="translate(580,120)">
+                <ellipse cx="80" cy="260" rx="70" ry="14" fill="rgba(0,0,0,0.2)"/>
+                <path d="M30 250 L30 160 Q30 110 80 110 Q130 110 130 160 L130 250 Z" fill="#5b7fd4"/>
+                <circle cx="80" cy="80" r="40" fill="#d4a574"/>
+                <path d="M38 70 Q38 18 80 15 Q122 18 122 70 Q112 35 80 32 Q48 35 38 70 Z" fill="#2d1f0f"/>
+                <rect x="-5" y="140" width="35" height="60" rx="5" fill="#1a1025" stroke="#7b9be8" stroke-width="2"/>
+                <circle cx="12" cy="170" r="4" fill="#7b9be8" class="phone-glow"/>
+                <path d="M30 200 Q-10 175 10 140" fill="none" stroke="#d4a574" stroke-width="12" stroke-linecap="round"/>
+                <text x="-50" y="120" font-size="20" fill="#7b9be8" class="float-heart">♥</text>
+              </g>
+              <!-- Connection arc -->
+              <path d="M260 220 Q450 100 640 220" fill="none" stroke="rgba(255,183,211,0.5)" stroke-width="2" stroke-dasharray="8 6" class="connection-line"/>
+              <circle cx="450" cy="160" r="6" fill="#ff8fb3" class="pulse-dot"/>
+            </svg>
+          </div>
+        </div>
+        <p class="hero-tagline">Even though distance separates us, my heart is always with you.</p>
+      </section>
+
+      <!-- Long distance scenes (animated cards) -->
+      <section class="scenes-section" id="scenesSection" aria-labelledby="scenesHeading">
+        <div class="section-header">
+          <p class="section-eyebrow">our long-distance story</p>
+          <h2 id="scenesHeading" class="section-title">Little moments, big feelings</h2>
+        </div>
+        <div class="scenes-grid">
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="28" r="14" fill="#f5d0b8"/><path d="M16 56 Q16 36 32 36 Q48 36 48 56 Z" fill="#8b5fc7"/><rect x="40" y="20" width="12" height="20" rx="2" fill="#2a1a3a" stroke="#a78bda" stroke-width="1.5"/></svg>
+            </div>
+            <h3>Waiting for a message</h3>
+            <p>She keeps her phone close, hoping your name lights up the screen.</p>
+          </div>
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="28" r="14" fill="#d4a574"/><path d="M16 56 Q16 36 32 36 Q48 36 48 56 Z" fill="#5b7fd4"/><rect x="12" y="20" width="12" height="20" rx="2" fill="#2a1a3a" stroke="#7b9be8" stroke-width="1.5"/><text x="40" y="30" font-size="12" fill="#ff8fb3">♥</text></svg>
+            </div>
+            <h3>Smiling at his phone</h3>
+            <p>He sees your message and the whole world feels lighter.</p>
+          </div>
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="20" r="14" fill="#fff5c8"/><path d="M8 56 Q32 40 56 56" fill="none" stroke="#c4b5fd" stroke-width="2"/><text x="10" y="50" font-size="10" fill="#ffb3d0">♥</text><text x="48" y="50" font-size="10" fill="#ffb3d0">♥</text></svg>
+            </div>
+            <h3>Same moon, different places</h3>
+            <p>Under the same moon, you both make a wish to be closer.</p>
+          </div>
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="28" r="14" fill="#f5d0b8"/><path d="M16 56 Q16 36 32 36 Q48 36 48 56 Z" fill="#8b5fc7"/><rect x="18" y="44" width="28" height="16" rx="4" fill="#f0d8c8"/></svg>
+            </div>
+            <h3>Hugging a pillow</h3>
+            <p>On lonely nights, she hugs a pillow and dreams of you.</p>
+          </div>
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><rect x="8" y="16" width="20" height="28" rx="3" fill="#2a1a3a" stroke="#a78bda" stroke-width="1.5"/><rect x="36" y="16" width="20" height="28" rx="3" fill="#2a1a3a" stroke="#7b9be8" stroke-width="1.5"/><path d="M28 30 L36 30" stroke="#ff8fb3" stroke-width="2"/></svg>
+            </div>
+            <h3>Video calling</h3>
+            <p>Even through a screen, your smile feels like home.</p>
+          </div>
+          <div class="scene-card reveal-on-scroll">
+            <div class="scene-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><rect x="10" y="20" width="44" height="28" rx="6" fill="#fff" opacity="0.9"/><text x="20" y="40" font-size="14" fill="#ff8fb3">♥ ♥</text></svg>
+            </div>
+            <h3>Chat bubbles & hearts</h3>
+            <p>Every "good morning" and "good night" feels like a hug.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Emotional letter -->
+      <section class="letter-section" id="letterSection" aria-labelledby="letterHeading">
+        <div class="section-header">
+          <p class="section-eyebrow">a letter from MARINE</p>
+          <h2 id="letterHeading" class="section-title">From my heart to yours</h2>
+        </div>
+        <div class="letter-card reveal-on-scroll">
+          <div class="letter-inner">
+            <p class="letter-greeting">Hey, my love...</p>
+            <p>I don't know how to explain everything I feel, but there is something I want you to understand.</p>
+            <p>Even though I cannot see you every day, you are still a part of my everyday life.</p>
+            <p>There are so many little moments when I wish you were here. Sometimes I have so many things to tell you, but I don't know where to begin.</p>
+            <p>I miss our conversations, your presence, your attention, and even the smallest moments we share.</p>
+            <p>Every day, I wish I could close this distance and spend a little time beside you.</p>
+            <p>I may not always express everything perfectly, but please never think that distance makes my love smaller.</p>
+            <p>If I could choose one thing right now, it would be to sit beside you, hold your hand, and tell you everything that I cannot express through a screen.</p>
+            <p>You are special to me in ways words cannot completely explain.</p>
+            <p>I miss you on ordinary days, difficult days, happy days, and even on days when I have nothing special to say.</p>
+            <p>I don't want a perfect relationship. I want something genuine, where we understand each other, communicate, respect each other, and keep choosing to care.</p>
+            <p>Until the day we can finally meet, remember that someone far away is thinking about you and wishing you were closer.</p>
+
+            <!-- Precious memory (inserted as specified) -->
+            <div class="memory-block">
+              <p class="memory-intro">Sometimes I look at this picture and wish I could go back to that beautiful moment. If only I could be beside you again, even for a little while...</p>
+              <figure class="polaroid-frame" id="polaroidFrame">
+                <div class="polaroid-inner">
+                  <img src="assets/memory.jpeg" alt="A precious memory we shared together" class="polaroid-img" id="memoryImg" loading="lazy" decoding="async">
+                </div>
+                <figcaption class="polaroid-caption">"One beautiful memory, forever in my heart ❤️"</figcaption>
+                <p class="polaroid-sign">With Love, Marine ✝</p>
+              </figure>
+              <p class="memory-outro">This is not just a picture to me. It is a memory I want to keep close to my heart. No matter how far apart we are, these little moments mean everything to me.</p>
+            </div>
+
+            <p class="letter-signoff">With all my love,</p>
+            <p class="letter-signature-name">MARINE ❤️</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive hearts -->
+      <section class="hearts-section" id="heartsSection" aria-labelledby="heartsHeading">
+        <div class="section-header">
+          <p class="section-eyebrow">tap a heart</p>
+          <h2 id="heartsHeading" class="section-title">Little notes from my heart</h2>
+          <p class="section-sub">Each heart holds a message I wish I could say to you in person.</p>
+        </div>
+        <div class="hearts-grid">
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="0" aria-label="Open message: I wish you were here">
+            <span class="heart-btn-icon" aria-hidden="true">❤️</span>
+            <span class="heart-btn-label">"I wish you were here."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="1" aria-label="Open message: I miss talking to you every day">
+            <span class="heart-btn-icon" aria-hidden="true">🥺</span>
+            <span class="heart-btn-label">"I miss talking to you every day."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="2" aria-label="Open message: I have a thousand things to tell you">
+            <span class="heart-btn-icon" aria-hidden="true">💌</span>
+            <span class="heart-btn-label">"I have a thousand things to tell you."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="3" aria-label="Open message: We look at the same moon">
+            <span class="heart-btn-icon" aria-hidden="true">🌙</span>
+            <span class="heart-btn-label">"We look at the same moon, even from different places."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="4" aria-label="Open message: I wish I could hug you right now">
+            <span class="heart-btn-icon" aria-hidden="true">🧸</span>
+            <span class="heart-btn-label">"I wish I could hug you right now."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="5" aria-label="Open message: Distance cannot erase what you mean to me">
+            <span class="heart-btn-icon" aria-hidden="true">💗</span>
+            <span class="heart-btn-label">"Distance cannot erase what you mean to me."</span>
+          </button>
+          <button class="heart-btn reveal-on-scroll" type="button" data-heart="6" aria-label="Open message: One day no more goodbyes through a screen">
+            <span class="heart-btn-icon" aria-hidden="true">🫂</span>
+            <span class="heart-btn-label">"One day, no more goodbyes through a screen."</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Voice message section -->
+      <section class="voice-section" id="voiceSection" aria-labelledby="voiceHeading">
+        <div class="section-header">
+          <p class="section-eyebrow">hear my heart</p>
+          <h2 id="voiceHeading" class="section-title">Listen to What My Heart Wants to Say 🎧</h2>
+        </div>
+        <div class="voice-card reveal-on-scroll">
+          <p class="voice-desc">Press play to hear these words spoken softly, the way I wish I could tell you in person.</p>
+          <div class="voice-controls">
+            <button class="voice-btn" id="voicePlayBtn" type="button" aria-label="Play narration">▶ Play</button>
+            <button class="voice-btn" id="voicePauseBtn" type="button" aria-label="Pause narration" disabled>⏸ Pause</button>
+            <button class="voice-btn" id="voiceReplayBtn" type="button" aria-label="Replay narration">↺ Replay</button>
+          </div>
+          <div class="voice-speed">
+            <label for="voiceSpeed">Speed:</label>
+            <input type="range" id="voiceSpeed" min="0.75" max="1.25" step="0.05" value="0.95">
+            <span id="voiceSpeedLabel">0.95×</span>
+          </div>
+          <div class="voice-caption" id="voiceCaption" aria-live="polite">
+            <p class="voice-caption-text" id="voiceCaptionText">Tap play to hear the message. The words will appear here as they are spoken.</p>
+          </div>
+          <p class="voice-note" id="voiceNote">If audio is not available on your device, you can still read the message above in the letter.</p>
+        </div>
+      </section>
+
+      <!-- Ending -->
+      <section class="ending-section" id="endingSection" aria-labelledby="endingHeading">
+        <div class="ending-content reveal-on-scroll">
+          <div class="ending-scene" aria-hidden="true">
+            <svg viewBox="0 0 600 300" class="ending-svg" focusable="false">
+              <defs>
+                <radialGradient id="endingGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ffb3d0" stop-opacity="0.6"/>
+                  <stop offset="100%" stop-color="#ff8fb3" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle cx="300" cy="150" r="120" fill="url(#endingGlow)"/>
+              <!-- Girl -->
+              <g transform="translate(80,60)">
+                <circle cx="60" cy="60" r="30" fill="#f5d0b8"/>
+                <path d="M30 60 Q30 20 60 18 Q90 20 90 60 Q82 35 60 32 Q38 35 30 60 Z" fill="#4a2d5c"/>
+                <path d="M30 100 L30 180 Q30 200 60 200 Q90 200 90 180 L90 100 Z" fill="#8b5fc7"/>
+                <rect x="70" y="110" width="24" height="40" rx="3" fill="#1a1025"/>
+              </g>
+              <!-- Boy -->
+              <g transform="translate(400,60)">
+                <circle cx="60" cy="60" r="30" fill="#d4a574"/>
+                <path d="M28 55 Q28 18 60 16 Q92 18 92 55 Q84 28 60 26 Q36 28 28 55 Z" fill="#2d1f0f"/>
+                <path d="M30 100 L30 180 Q30 200 60 200 Q90 200 90 180 L90 100 Z" fill="#5b7fd4"/>
+                <rect x="-4" y="110" width="24" height="40" rx="3" fill="#1a1025"/>
+              </g>
+              <!-- hearts floating -->
+              <text x="200" y="80" font-size="24" fill="#ff8fb3" class="ending-heart-float">♥</text>
+              <text x="380" y="70" font-size="20" fill="#c4b5fd" class="ending-heart-float" style="animation-delay:0.5s">♥</text>
+              <text x="290" y="50" font-size="18" fill="#ffb3d0" class="ending-heart-float" style="animation-delay:1s">♥</text>
+            </svg>
+          </div>
+          <h2 id="endingHeading" class="ending-quote">"Distance is just the space between two places. It cannot measure how much someone means to you."</h2>
+          <p class="ending-signoff">Until we meet again... With Love, <span class="ending-merine">MARINE ❤️</span></p>
+          <div class="ending-big-heart" aria-hidden="true">
+            <svg viewBox="0 0 64 64" class="big-heart-svg">
+              <path d="M32 56 C10 40 4 30 4 20 C4 10 12 4 20 4 C24 4 28 6 32 10 C36 6 40 4 44 4 C52 4 60 10 60 20 C60 30 54 40 32 56Z" fill="#ff8fb3"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MERINE Signature (Catholic-inspired) -->
+    <div class="merine-signature-block" aria-hidden="true">
+      <div class="signature-decorations">
+        <span class="sig-flower sig-flower-left">❧</span>
+        <span class="sig-cross">✝</span>
+        <span class="sig-heart">♡</span>
+        <span class="sig-flower sig-flower-right">❧</span>
+      </div>
+      <p class="merine-signature-text">Marine</p>
+    </div>
+
+    <footer class="site-footer">
+      <p>Made with love, from <span class="footer-merine">Marine</span> ✝ ♡</p>
+      <p class="footer-tiny">Miles apart, but never apart in heart.</p>
+    </footer>
+  </div>
+
+  <!-- Heart message modal -->
+  <dialog class="heart-modal" id="heartModal" aria-labelledby="heartModalTitle">
+    <div class="heart-modal-content">
+      <button class="heart-modal-close" id="heartModalClose" type="button" aria-label="Close message">×</button>
+      <div class="heart-modal-icon" id="heartModalIcon" aria-hidden="true">❤️</div>
+      <h3 class="heart-modal-title" id="heartModalTitle">A note from Merine</h3>
+      <p class="heart-modal-message" id="heartModalMessage"></p>
+      <button class="heart-modal-btn" id="heartModalBtn" type="button">Close</button>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
